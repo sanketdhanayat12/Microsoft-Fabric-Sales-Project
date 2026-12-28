@@ -1,7 +1,7 @@
 # Microsoft-Fabric-Sales-Project
 Developed an end-to-end Sales Analytics solution using Microsoft Fabric, implementing a complete data engineering and business intelligence workflow to transform raw sales data into actionable business insights.
 
-Key Responsibilities & Implementation:
+Key Responsibilities & Implementation: 
 
 Data Ingestion: Configured automated data ingestion from an HTTP source (RawSalesCSV) using Microsoft Fabric Data Pipeline (pl_ingest_sales).
 
