@@ -3,7 +3,7 @@ Developed an end-to-end Sales Analytics solution using Microsoft Fabric, impleme
 
 Key Responsibilities & Implementation:
 
-Data Ingestion: Configured automated data ingestion from an HTTP source (RawSalesCSV) using Microsoft Fabric Data Pipeline (pl_ingest_sell).
+Data Ingestion: Configured automated data ingestion from an HTTP source (RawSalesCSV) using Microsoft Fabric Data Pipeline (pl_ingest_sales).
 
 Medallion Architecture: Designed and implemented a three-layer Medallion Architecture (Bronze, Silver, and Gold) using Microsoft Fabric Lakehouse.
 
